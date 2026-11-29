@@ -1,6 +1,5 @@
 const r = require("raylib");
 const s = require("./square");
-const c = require("./collision");
 const p = require("./player");
 
 const running = function () {
@@ -8,20 +7,20 @@ const running = function () {
 };
 
 const setup = function () {
-    const WIDTH = 800;
-    const HEIGHT = 500;
+    const WIDTH = 816;
+    const HEIGHT = 512;
     const FPS = 120;
 
-    const square1 = s.create(0, 0, 30, 30, r.RED, { x: 400, y: 400 });
+    const square1 = s.create(0, 0, 64, 64, r.RED, { x: 512, y: 512 });
 
-    const square2 = s.create(400, 100, 30, 30, r.GREEN, {
-        x: 250,
-        y: 250,
+    const square2 = s.create(400, 100, 64, 64, r.GREEN, {
+        x: 256,
+        y: 256,
     });
 
-    const square3 = s.create(600, 200, 30, 30, r.BLUE, { x: 500, y: 500 });
+    const square3 = s.create(600, 200, 64, 64, r.BLUE, { x: 256, y: 256 });
 
-    const player = p.create(0, 0, 30, 30, r.BLACK, { x: 400, y: 400 });
+    const player = p.create(0, 0, 64, 64, r.BLACK, { x: 400, y: 400 });
 
     r.SetTraceLogLevel(r.LOG_NONE);
     r.InitWindow(WIDTH, HEIGHT, "SQUARE1");
